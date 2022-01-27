@@ -10,3 +10,4 @@
 ![](https://github.com/TEAM-G6/Activity-1/blob/main/fun%20tab.png)
 
 ## PRODUCT MACHINE DESIGN
+![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/shivkumar.jpeg)
