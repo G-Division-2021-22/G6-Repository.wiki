@@ -26,3 +26,15 @@
 
 
 ## Pugh Chart
+|Design Observation|Weight|Poorva|Indrajit|Saikumar|Shivkumar|Abhishek|
+|------------------|------|------|--------|--------|---------|--------|
+|Aesthetics|5|++|+|+|+|++|
+|Installation|2|0|0|0|0|0|
+|Cost|6|-|+|+|-|-|
+|Safety|6|+|+|-|+|+|
+|Ease of use|8|+|+|+|+|+|
+|Maintenance|3|+|+|-|+|+|
+|Space|4|+|+|+|+|-|
+|(+)Score|-|31|32|26|26|27|
+|(-)Score|-|6|0|9|6|10|
+|(-)Score|-|25|32|17|20|17|
