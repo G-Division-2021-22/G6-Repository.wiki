@@ -10,4 +10,19 @@
 ![](https://github.com/TEAM-G6/Activity-1/blob/main/fun%20tab.png)
 
 ## PRODUCT MACHINE DESIGN
+
+### Shivkumar Mali
 ![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/shivkumar.jpeg)
+
+### Saikumar Hanchinamani
+![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/Saikumar.jpeg)
+
+### Indrajit Deokar
+![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/Indrajit.jpeg)
+
+
+### Abhishek Rathod
+![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/Abhishek.jpeg)
+
+
+## Pugh Chart
