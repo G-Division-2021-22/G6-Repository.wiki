@@ -18,7 +18,7 @@
 ![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/Saikumar.jpeg)
 
 ### Indrajit Deokar
-![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/Indrajit.jpeg)
+![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/ind%20design.jpg)
 
 
 ### Abhishek Rathod
