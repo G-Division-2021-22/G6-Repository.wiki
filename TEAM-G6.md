@@ -1,0 +1,57 @@
+# NEED STATMENT:
+ Automatic shoe polishing machine for a five star hotel.
+## Problem Definition:
+  Hotel owner wants to install an automatic portable shoe polishing machine of size 30"X50" and of weight 4Kg. Near the hotel entrance. Maximum manufacturing cost should not exceed more than Rs. 10,000. It should operate on electricity as well as on battery. It should have two options of glossy and mat finish in Black and Brown colour variants. It should indicate the progress of work in percentage and also simultaneously play background music for 30 second for mind diversion of gust. And finish the process within this time.
+The machine should be manufactured within 2-3 month. 
+
+## Table     :1
+|SL.NO.|Question|Answer|objective/Function/Constraient|
+|------|--------|------|----------------------------|
+|1.|Should the machine be automatic or manual?|The machine should be automatic| Objective|
+|2.|Work of the machine?| To polish the shoes| Function|
+|3.|Budget of the machine?|The budget should be maximum RS.10,000|Constraint|
+|4.|Should the machine be portable or fixed?| The machine should be portable| Objective|
+|5.|Dimension of the machine?| Dimension should 30X50 inch|Constraint|
+|6.|iIn what time one shoe should polish| Shoe should polish in minimum 30 seconds |Constraint||
+|7.|What should be the power supply|Machine should work on electricity as well as on battery| Function|
+|8.|What should be the maximum weight of Machine?|Weight of machine should be maximum of 4Kg|Constraint|
+|9.|Time given to manufacture the machine?|Within 2 to 3 month we should manufacture machine| Constraint|
+|10.|Types of polishing|Their should glossy and mat type of polish|Objective|
+|11.|Polishing colour |Black and Blue colour polish|Objective|
+|12.|Material of machine|Manufectured of acrylic sheet or foam sheet|Objective|
+|13.|Indications|It should display percentage screening of process|function|
+|14.|Diversion for customer|It should play background music while polishing|function|
+|15.|installation of sensers|1. Machine should sense the shoe when some one places shoe on the machine 2.Machine should sense the color of the shoe|Function|
+       
+                   Table 2: Objectives Identified
+
+|Sl.No.|Objectives Identified|
+|------|---------------------|
+|01.|Machine should be automatic|
+|02.|Machine should be portable|
+|03.|Their should glossy and mat type of polish|
+|04.|Black and Blue colour polish|
+|05.|Manufectured of acrylic sheet or foam sheet|
+
+
+                   Table 3: Functions Identified
+|Sl.No.|Functions Identified|
+|------|--------------------|
+|01.|Polish the shoes|
+|02.|Machine should work on electricity as well as on battry|
+|03.|It should display percentage screening of process|
+|04.|It should play background music while polishing|
+|05.| Machine should sense the shoe when some one places shoe on the machine|
+|06.|Machine should sense the color of the shoe|
+
+
+
+                   Table 4: Constraint Identified
+
+|Sl.No.|Constraint Identified|
+|------|---------------------|
+|01.|Budget should be maximum RS.10,000|
+|02.|Dimension should 30X50 inch|
+|03.|Shoe should polish in minimum 30 seconds|
+|04.|Weight of machine should be maximum of 4Kg|
+|05.|Within 2 to 3 month we should manufacture machine|
