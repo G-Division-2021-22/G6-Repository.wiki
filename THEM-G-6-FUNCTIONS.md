@@ -9,6 +9,16 @@
 # FUNCTION TABLE
 ![](https://github.com/TEAM-G6/Activity-1/blob/main/fun%20tab.png)
 
+
+## Morphological Chart
+|Sl.No.|Mechanism|Mean 1|Mean 2|Mean 3|Mean 4|
+|------|---------|------|------|------|------|
+|01.|Rotating Brush|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(2).jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(3).jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download.jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(1).jpg?raw=true)|
+|02.|Sensing Objects|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(4).jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(5).jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(3).jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(2).jpg?raw=true)|
+|03.|Indication|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(7).jpg?raw=true)LCD Indicator|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(7).jpg?raw=true)LED Indicator|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(8).jpg?raw=true)Buzzer Indicator||
+|04.|polishing Wheel |![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(6).jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/bcc881677f8c24c86dea2b54222d8cf26109ee5e_original.jpeg?raw=true)|||
+|05.|Polishing Material|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(5).jpg?raw=true)Polishing Gell|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(6).jpg?raw=true)Polishing creem|||
+
 ## PRODUCT MACHINE DESIGN
 
 ### Shivkumar Mali
@@ -22,7 +32,7 @@
 
 
 ### Abhishek Rathod
-![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/Abhishek.jpeg)
+
 
 
 ## Pugh Chart
