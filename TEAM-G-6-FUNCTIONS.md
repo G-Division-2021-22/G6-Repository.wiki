@@ -33,6 +33,10 @@
 
 
 ### Abhishek Rathod
+![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/abhi.jpeg?raw=true)
+
+### Poorva Havanur
+![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/poorva.jpeg?raw=true)
 
 
 
