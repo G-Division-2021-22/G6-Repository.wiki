@@ -26,7 +26,7 @@
 ![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/shivkumar.jpeg)
 
 ### Saikumar Hanchinamani
-![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/Saikumar.jpeg)
+![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/sai%20design.jpeg?raw=true)
 
 ### Indrajit Deokar
 ![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/ind%20design.jpg)
