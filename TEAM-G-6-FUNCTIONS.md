@@ -37,9 +37,10 @@
 
 ### Poorva Havanur
 ![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/poorva.jpeg?raw=true)
+## MACHINE 3D Design 
+![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/Screenshot%202022-03-31%20115727.png)
 
-
-
+![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/Screenshot%202022-03-31%20115827.png)
 ## Pugh Chart
 |Design Observation|Weight|Poorva|Indrajit|Saikumar|Shivkumar|Abhishek|
 |------------------|------|------|--------|--------|---------|--------|
