@@ -38,7 +38,7 @@ The machine should be manufactured within 2-3 month.
 |Sl.No.|Functions Identified|
 |------|--------------------|
 |01.|Polish the shoes|
-|02.|Machine should work on electricity as well as on battevry|
+|02.|Machine should work on electricity as well as on battery|
 |03.|It should display percentage screening of process|
 |04.|It should play background music while polishing|
 |05.| Machine should sense the shoe when some one places shoe on the machine|
