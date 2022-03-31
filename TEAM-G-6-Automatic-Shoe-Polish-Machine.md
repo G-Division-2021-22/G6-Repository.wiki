@@ -55,5 +55,5 @@ The machine should be manufactured within 2-3 month.
 |04.|Weight of machine should be maximum of 4Kg|
 |05.|Within 2 to 3 month we should manufacture machine|
 
-# Problem Definition 1:Manufacturing semi automatic portable shoe polishing machine. Machine budget should not exceed more than Rs.4000 , machine size should maximum 20 x 30 inches. It should operate on electricity as well as on battery. Machine should quickly complete the polishing work.
+## Problem Definition 1:Manufacturing semi automatic portable shoe polishing machine. Machine budget should not exceed more than Rs.4000 , machine size should maximum 20 x 30 inches. It should operate on electricity as well as on battery. Machine should quickly complete the polishing work.
  The machine should be manufactured within 2-3 month. 
