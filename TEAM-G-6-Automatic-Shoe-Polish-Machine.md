@@ -1,7 +1,7 @@
 # NEED STATMENT:
  ## Automatic shoe polish machine : In a five star hotel at Belgaum, hotel owner wants to install an automatic portable shoe polishing machine,so that guest can't get difficulty in polishing the shoe.
 # Problem Definition:
-  Hotel owner wants to install an automatic portable shoe polishing machine of size 30"X50" and of weight 4Kg. Near the hotel entrance. Maximum manufacturing cost should not exceed more than Rs. 10,000. It should operate on electricity as well as on battery. It should have glossy finish in Black colour. It should indicate the progress of work in percentage and also simultaneously play background music for 30 second for mind diversion of gust. And finish the process within this time.
+  Hotel owner wants to install an automatic portable shoe polishing machine of size 20"X30" and of weight 4Kg. Near the hotel entrance. Maximum manufacturing cost should not exceed more than Rs. 10,000. It should operate on electricity as well as on battery. It should have glossy finish in Black color. It should indicate the progress of work in percentage and also simultaneously play background music for 30 second for mind diversion of gust. And finish the process within this time.
 The machine should be manufactured within 2-3 month. 
 
 ## Table     :1
@@ -54,3 +54,6 @@ The machine should be manufactured within 2-3 month.
 |03.|Shoe should polish in minimum 60 seconds|
 |04.|Weight of machine should be maximum of 4Kg|
 |05.|Within 2 to 3 month we should manufacture machine|
+
+# Problem Definition 1:Manufacturing semi automatic portable shoe polishing machine. Machine budget should not exceed more than Rs.4000 , machine size should maximum 20 x 30 inches. It should operate on electricity as well as on battery. Machine should quickly complete the polishing work.
+ The machine should be manufactured within 2-3 month. 
