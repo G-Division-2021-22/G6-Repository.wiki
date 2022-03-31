@@ -29,16 +29,16 @@ The machine should be manufactured within 2-3 month.
 |------|---------------------|
 |01.|Machine should be automatic|
 |02.|Machine should be portable|
-|03.|Their should glossy type of polish|
+|03.|There should be glossy type of polish|
 |04.|Black colour polish|
-|05.|Manufectured from acrylic sheet or foam sheet|
+|05.|Manufactured from acrylic sheet or foam sheet|
 
 
                    Table 3: Functions Identified
 |Sl.No.|Functions Identified|
 |------|--------------------|
 |01.|Polish the shoes|
-|02.|Machine should work on electricity as well as on battry|
+|02.|Machine should work on electricity as well as on battevry|
 |03.|It should display percentage screening of process|
 |04.|It should play background music while polishing|
 |05.| Machine should sense the shoe when some one places shoe on the machine|
@@ -50,10 +50,10 @@ The machine should be manufactured within 2-3 month.
 |Sl.No.|Constraint Identified|
 |------|---------------------|
 |01.|Budget should be maximum RS.10,000|
-|02.|Dimension should 20X30 inch|
-|03.|Shoe should polish in minimum 60 seconds|
+|02.|Dimension should 20 X 30 inch|
+|03.|Shoe should get polished in minimum 60 seconds|
 |04.|Weight of machine should be maximum of 4Kg|
-|05.|Within 2 to 3 month we should manufacture machine|
+|05.|Machine should be manufactured within 2 to 3 months|
 
 ## Problem Definition 1:
 Manufacturing semi automatic portable shoe polishing machine. Machine budget should not exceed more than Rs.4000 , machine size should maximum 20 x 30 inches. It should operate on electricity as well as on battery. Machine should quickly complete the polishing work.
