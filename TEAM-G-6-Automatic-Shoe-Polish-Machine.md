@@ -1,7 +1,7 @@
 # NEED STATMENT:
  ## Automatic shoe polish machine : In a five star hotel at Belgaum, hotel owner wants to install an automatic portable shoe polishing machine,so that guest can't get difficulty in polishing the shoe.
 # Problem Definition:
-  Hotel owner wants to install an automatic portable shoe polishing machine of size 20"X30" and of weight 4Kg. Near the hotel entrance. Maximum manufacturing cost should not exceed more than Rs. 10,000. It should operate on electricity as well as on battery. It should have glossy finish in Black color. It should indicate the progress of work in percentage and also simultaneously play background music for 30 second for mind diversion of gust. And finish the process within this time.
+  Hotel owner wants to install an automatic portable shoe polishing machine of size 20"X30" and of weight 4Kg. Near the hotel entrance. Maximum manufacturing cost should not exceed more than Rs. 10,000. It should operate on electricity as well as on battery. It should have glossy finish in Black color. It should play background music for 30 second for mind diversion of gust. And finish the process within short time.
 The machine should be manufactured within 2-3 month. 
 
 ## Table     :1
@@ -19,9 +19,8 @@ The machine should be manufactured within 2-3 month.
 |10.|Types of polishing|Their should glossy type of polish|Objective|
 |11.|Polishing colour |Black colour polish|Objective|
 |12.|Material of machine|Manufectured of acrylic sheet or foam sheet|Objective|
-|13.|Indications|It should display percentage screening of process|function|
-|14.|Diversion for customer|It should play background music while polishing|function|
-|15.|installation of sensers|1. Machine should sense the shoe when some one places shoe on the machine|Function|
+|13.|Diversion for customer|It should play background music while polishing|function|
+|14.|installation of sensers|1. Machine should sense the shoe when some one places shoe on the machine|Function|
        
                    Table 2: Objectives Identified
 
@@ -39,9 +38,8 @@ The machine should be manufactured within 2-3 month.
 |------|--------------------|
 |01.|Polish the shoes|
 |02.|Machine should work on electricity as well as on battery|
-|03.|It should display percentage screening of process|
-|04.|It should play background music while polishing|
-|05.| Machine should sense the shoe when some one places shoe on the machine|
+|03.|It should play background music while polishing|
+|04.| Machine should sense the shoe when some one places shoe on the machine|
 
 
 
