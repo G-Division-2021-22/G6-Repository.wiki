@@ -16,9 +16,8 @@
 |------|---------|------|------|------|------|
 |01.|Brush Rotating machine|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(2).jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(3).jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download.jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(1).jpg?raw=true)|
 |02.|IR Sensor|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(3).jpg?raw=true)|
-|03.|Indication|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(7).jpg?raw=true)LCD Indicator|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(7).jpg?raw=true)LED Indicator|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(8).jpg?raw=true)Buzzer Indicator||
-|04.|polishing Wheel |![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(6).jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/bcc881677f8c24c86dea2b54222d8cf26109ee5e_original.jpeg?raw=true)|||
-|05.|Polishing Material|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(5).jpg?raw=true)Polishing Gel|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(6).jpg?raw=true)Polishing cream|||
+|03.|polishing Wheel |![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/images%20(6).jpg?raw=true)|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/bcc881677f8c24c86dea2b54222d8cf26109ee5e_original.jpeg?raw=true)|||
+|04.|Polishing Material|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(5).jpg?raw=true)Polishing Gel|![](https://github.com/G-Division-2021-22/G6-Repository/blob/main/download%20(6).jpg?raw=true)Polishing cream|||
 
 ## PRODUCT MACHINE DESIGN
 
