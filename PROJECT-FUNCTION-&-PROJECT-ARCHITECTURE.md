@@ -2,10 +2,9 @@
 |Sl.No.|function|
 |------|--------|
 |01.|Polish the shoes|
-|02.|Machine should work on electricity as well as on battry|
-|03.|It should display percentage screening of process|
-|04.|It should play background music while polishing|
-|05.|Machine should sense the shoe when some one places shoe on the machine|
+|02.|Machine should work on electricity as well as on battery|
+|03.|It should play background music while polishing|
+|04.|Machine should sense the shoe when some one places shoe on the machine|
 
 # FUNCTION TREE
 ![](https://github.com/TEAM-G6/Activity-1/blob/main/fun%20tab.png)
